@@ -56,9 +56,9 @@ sudo pip3 install git+http://github.com/storaged-project/blivet-gui.git
 sudo dnf install python3-pip git
 ```
 * Install blivet library using pip
-  ```
-  sudo pip3 install blivet
-  ```
+```
+sudo pip3 install blivet
+```
 * Install blivet-gui
 ```
 sudo pip3 install git+http://github.com/storaged-project/blivet-gui.git
