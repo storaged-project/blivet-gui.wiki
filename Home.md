@@ -48,8 +48,8 @@ sudo pip3 install git+http://github.com/storaged-project/blivet-gui.git
 ## OpenMandriva
 
 * Install dependencies:
-  ```
-  sudo dnf install polkit-agent libblockdev-plugins-all python python-gobject3 gtk+3.0 lib64gtk-gir3.0 python3-libselinux python-blockdev python-bytesize python-parted python-gi pyudev python-six systemd
+```
+sudo dnf install polkit-agent libblockdev-plugins-all python python-gobject3 gtk+3.0 lib64gtk-gir3.0 python3-libselinux python-blockdev python-bytesize python-parted python-gi pyudev python-six systemd
   ```
 * Install pip and git (needed to install blivet and blivet-gui)
 ```
